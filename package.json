@@ -1,0 +1,17 @@
+{
+  "name": "recall-predictor-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node db/seed/seedCsv.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.0.3",
+    "express": "^4.19.2",
+    "mongoose": "^7.0.3",
+    "python-shell": "^5.0.0"
+  }
+}
